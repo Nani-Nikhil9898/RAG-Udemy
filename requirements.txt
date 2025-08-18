@@ -17,3 +17,8 @@ pandas
 openpyxl
 jq
 unstructured[all-docs]
+matplotlib
+
+## Embeddings
+langchain_huggingface
+sentence-transformers
